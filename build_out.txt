@@ -1,0 +1,3 @@
+Running Gradle task 'assembleDebug'...                          
+Project dir is C:\Users\SHUBHAM UPADHYAY\GoSecure\android
+Running Gradle task 'assembleDebug'...                             30.7s
